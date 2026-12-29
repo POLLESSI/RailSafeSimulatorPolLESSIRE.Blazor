@@ -1,0 +1,52 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="8.0.34" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="AssetBackups\" />
+    <Folder Include="Components\AI\" />
+    <Folder Include="Components\Analytics\" />
+    <Folder Include="Components\Charts\" />
+    <Folder Include="DTOs\jsInterop\" />
+    <Folder Include="DTOs\Options\" />
+    <Folder Include="Enums\" />
+    <Folder Include="images\" />
+    <Folder Include="Mappings\" />
+    <Folder Include="Models\" />
+    <Folder Include="Utils\" />
+    <Folder Include="SignalR\" />
+    <Folder Include="Security\" />
+    <Folder Include="Services\Extensions\" />
+    <Folder Include="Services\Interfaces\" />
+    <Folder Include="Services\Interop\" />
+    <Folder Include="Services\Security\" />
+    <Folder Include="Services\Records\" />
+    <Folder Include="Shared\Options\" />
+    <Folder Include="Shared\StaticConfig\Constants\" />
+    <Folder Include="wwwroot\css\animations\" />
+    <Folder Include="wwwroot\css\base\" />
+    <Folder Include="wwwroot\css\components\" />
+    <Folder Include="wwwroot\css\external\" />
+    <Folder Include="wwwroot\css\utilities\" />
+    <Folder Include="wwwroot\css\themes\" />
+    <Folder Include="wwwroot\fonts\" />
+    <Folder Include="wwwroot\icons\" />
+    <Folder Include="wwwroot\images\" />
+    <Folder Include="wwwroot\js\app\" />
+    <Folder Include="wwwroot\js\core\" />
+    <Folder Include="wwwroot\js\diagnostics\" />
+    <Folder Include="wwwroot\js\vendor\" />
+    <Folder Include="wwwroot\lib\dist\css\" />
+    <Folder Include="wwwroot\lib\dist\js\" />
+    <Folder Include="wwwroot\svg\" />
+  </ItemGroup>
+
+</Project>
